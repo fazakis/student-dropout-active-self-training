@@ -75,3 +75,23 @@ python experiment/grid.py --detector-python .venv-detector/bin/python
 - `scripts/analyze_scores.py`: paired comparisons, Holm corrections and ranks. The omnibus test uses the printed two-decimal means across 13 dataset–budget blocks; the descriptive ranks use unrounded scores. The earliest budget reaching 99% is descriptive, not an equivalence test.
 - `artwork/`: the framework illustration, settings and typesetting layouts; table values are filled from the released results.
 - `CITATION.cff` identifies the authors and manuscript. The MIT license covers author-owned release code. Third-party software and datasets retain their respective licenses and attributions.
+
+## CPU smoke checks
+
+From a clean clone, using seed 42 and outer fold 1, all six budget evaluations below reproduce the shipped confusion counts, selected thresholds and label counts. The F1 values here refer to **one test fold**, not the manuscript's three-seed means.
+
+```bash
+python experiment/run.py Portugal SUP LR O --until 10
+python experiment/run.py Portugal AL-ST LR O --until 20
+python experiment/run.py OULAD ST CatBoost D --until 10 --detector-python .venv-detector/bin/python
+python experiment/run.py XuetangX AL RF O --until .25
+```
+
+| Dataset / configuration | Labels (%) | Cutoff | TN / FP / FN / TP | Withdrawal or dropout F1 (%) |
+|---|---:|---:|---|---:|
+| Portugal SUP(LR)-O | 10 | 0.5 | 413 / 28 / 53 / 232 | 85.14 |
+| Portugal ALST(LR)-O | 10 | 0.7 | 418 / 23 / 59 / 226 | 84.64 |
+| Portugal ALST(LR)-O | 20 | 0.3 | 412 / 29 / 43 / 242 | 87.05 |
+| OULAD ST(CB)-D | 10 | 0.2 | 4452 / 32 / 717 / 23 | 5.79 |
+| XuetangX AL(RF)-O | 0.1 | 0.4 | 1445 / 2692 / 256 / 15223 | 91.17 |
+| XuetangX AL(RF)-O | 0.25 | 0.6 | 2623 / 1514 / 1034 / 14445 | 91.90 |
