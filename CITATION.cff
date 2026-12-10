@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using this reproduction package."
+title: "Combining Active Learning and Self-Training for Student Dropout Prediction: A Multi-Dataset Evaluation with Deep SVDD-Based Feature Augmentation"
+type: software
+authors:
+  - family-names: Fazakis
+    given-names: Nikos
+  - family-names: Kostopoulos
+    given-names: Georgios
+  - family-names: Kotsiantis
+    given-names: Sotiris
+repository-code: "https://github.com/fazakis/student-dropout-active-self-training"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Combining Active Learning and Self-Training for Student Dropout Prediction: A Multi-Dataset Evaluation with Deep SVDD-Based Feature Augmentation"
+  year: 2026
+  authors:
+    - {family-names: Fazakis, given-names: Nikos}
+    - {family-names: Kostopoulos, given-names: Georgios}
+    - {family-names: Kotsiantis, given-names: Sotiris}

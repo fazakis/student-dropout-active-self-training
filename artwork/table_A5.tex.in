@@ -1,0 +1,29 @@
+\begin{table}[H]\centering\footnotesize\caption{\label{ouladmetrics}OULAD: additional held-out metrics (means over 15 folds). PR-AUC uses trapezoidal integration.}\begin{tabular}{lrrrrr}\toprule
+Method & Budget (\%) & ROC-AUC & PR-AUC & MCC & Balanced acc.\\\midrule
+ALST(CB)-D & 10 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-D & 20 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-D & 40 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-D & 60 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-O & 10 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-O & 20 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-O & 40 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-O & 60 & @2@ & @3@ & @4@ & @5@\\
+ALST(LR)-D & 60 & @2@ & @3@ & @4@ & @5@\\
+ALST(LR)-O & 60 & @2@ & @3@ & @4@ & @5@\\
+ALST(RF)-D & 60 & @2@ & @3@ & @4@ & @5@\\
+ALST(RF)-O & 60 & @2@ & @3@ & @4@ & @5@\\
+AL(CB)-D & 10 & @2@ & @3@ & @4@ & @5@\\
+AL(CB)-D & 40 & @2@ & @3@ & @4@ & @5@\\
+AL(CB)-D & 60 & @2@ & @3@ & @4@ & @5@\\
+AL(CB)-O & 60 & @2@ & @3@ & @4@ & @5@\\
+AL(LR)-D & 60 & @2@ & @3@ & @4@ & @5@\\
+AL(LR)-O & 60 & @2@ & @3@ & @4@ & @5@\\
+AL(RF)-D & 60 & @2@ & @3@ & @4@ & @5@\\
+AL(RF)-O & 60 & @2@ & @3@ & @4@ & @5@\\
+ST(CB)-D & 60 & @2@ & @3@ & @4@ & @5@\\
+ST(CB)-O & 60 & @2@ & @3@ & @4@ & @5@\\
+ST(LR)-D & 60 & @2@ & @3@ & @4@ & @5@\\
+ST(LR)-O & 60 & @2@ & @3@ & @4@ & @5@\\
+ST(RF)-D & 60 & @2@ & @3@ & @4@ & @5@\\
+ST(RF)-O & 60 & @2@ & @3@ & @4@ & @5@\\
+\bottomrule\end{tabular}\end{table}

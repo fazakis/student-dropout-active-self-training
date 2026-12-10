@@ -1,0 +1,9 @@
+\begin{table}[H]\centering\footnotesize\caption{OULAD: passive supervised F1 (\%) by label budget, using Algorithm~\ref{tab:alg3}.}\begin{tabular}{lrrrrr}\toprule
+Input & 10\% & 20\% & 40\% & 60\% & 100\%\\\midrule
+(CB)-D & @1@ & @2@ & @3@ & @4@ & @5@\\
+(CB)-O & @1@ & @2@ & @3@ & @4@ & @5@\\
+(LR)-D & @1@ & @2@ & @3@ & @4@ & @5@\\
+(LR)-O & @1@ & @2@ & @3@ & @4@ & @5@\\
+(RF)-D & @1@ & @2@ & @3@ & @4@ & @5@\\
+(RF)-O & @1@ & @2@ & @3@ & @4@ & @5@\\
+\bottomrule\end{tabular}\end{table}

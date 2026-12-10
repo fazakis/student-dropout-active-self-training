@@ -1,0 +1,25 @@
+\begin{table}[H]\centering\footnotesize\caption{XuetangX: additional held-out metrics (means over 15 folds). PR-AUC uses trapezoidal integration.}\begin{tabular}{lrrrrr}\toprule
+Method & Budget (\%) & ROC-AUC & PR-AUC & MCC & Balanced acc.\\\midrule
+ALST(CB)-D & 0.25 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-D & 0.5 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-D & 2 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-O & 0.25 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-O & 0.5 & @2@ & @3@ & @4@ & @5@\\
+ALST(CB)-O & 2 & @2@ & @3@ & @4@ & @5@\\
+ALST(LR)-D & 2 & @2@ & @3@ & @4@ & @5@\\
+ALST(LR)-O & 2 & @2@ & @3@ & @4@ & @5@\\
+ALST(RF)-D & 2 & @2@ & @3@ & @4@ & @5@\\
+ALST(RF)-O & 2 & @2@ & @3@ & @4@ & @5@\\
+AL(CB)-D & 2 & @2@ & @3@ & @4@ & @5@\\
+AL(CB)-O & 2 & @2@ & @3@ & @4@ & @5@\\
+AL(LR)-D & 2 & @2@ & @3@ & @4@ & @5@\\
+AL(LR)-O & 2 & @2@ & @3@ & @4@ & @5@\\
+AL(RF)-D & 2 & @2@ & @3@ & @4@ & @5@\\
+AL(RF)-O & 2 & @2@ & @3@ & @4@ & @5@\\
+ST(CB)-D & 2 & @2@ & @3@ & @4@ & @5@\\
+ST(CB)-O & 2 & @2@ & @3@ & @4@ & @5@\\
+ST(LR)-D & 2 & @2@ & @3@ & @4@ & @5@\\
+ST(LR)-O & 2 & @2@ & @3@ & @4@ & @5@\\
+ST(RF)-D & 2 & @2@ & @3@ & @4@ & @5@\\
+ST(RF)-O & 2 & @2@ & @3@ & @4@ & @5@\\
+\bottomrule\end{tabular}\end{table}

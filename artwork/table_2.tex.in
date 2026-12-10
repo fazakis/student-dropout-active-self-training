@@ -1,0 +1,35 @@
+\begin{table}[H]
+\caption{F1-Scores of the Evaluated Methods on the Portugal Dataset}
+\label{tab:2}
+\begin{adjustwidth}{-\extralength}{0cm}
+\footnotesize
+\begin{tabularx}{\fulllength}{l L L L L L}
+\toprule
+\textbf{Method} & \textbf{10}\% & \textbf{20}\% & \textbf{40}\% & \textbf{60}\%\\
+\midrule
+\multicolumn{5}{l}{\textbf{Self-training}}\\\midrule
+Self-training(RF)-O & @ST__RF__O:0@\,\ensuremath{\pm}\,@ST__RF__O:1@ & @ST__RF__O:2@\,\ensuremath{\pm}\,@ST__RF__O:3@ & @ST__RF__O:4@\,\ensuremath{\pm}\,@ST__RF__O:5@ & @ST__RF__O:6@\,\ensuremath{\pm}\,@ST__RF__O:7@\\
+Self-training(RF)-D & @ST__RF__D:0@\,\ensuremath{\pm}\,@ST__RF__D:1@ & @ST__RF__D:2@\,\ensuremath{\pm}\,@ST__RF__D:3@ & @ST__RF__D:4@\,\ensuremath{\pm}\,@ST__RF__D:5@ & @ST__RF__D:6@\,\ensuremath{\pm}\,@ST__RF__D:7@\\
+Self-training(CB)-O & @ST__CatBoost__O:0@\,\ensuremath{\pm}\,@ST__CatBoost__O:1@ & @ST__CatBoost__O:2@\,\ensuremath{\pm}\,@ST__CatBoost__O:3@ & @ST__CatBoost__O:4@\,\ensuremath{\pm}\,@ST__CatBoost__O:5@ & @ST__CatBoost__O:6@\,\ensuremath{\pm}\,@ST__CatBoost__O:7@\\
+Self-training(CB)-D & @ST__CatBoost__D:0@\,\ensuremath{\pm}\,@ST__CatBoost__D:1@ & @ST__CatBoost__D:2@\,\ensuremath{\pm}\,@ST__CatBoost__D:3@ & @ST__CatBoost__D:4@\,\ensuremath{\pm}\,@ST__CatBoost__D:5@ & @ST__CatBoost__D:6@\,\ensuremath{\pm}\,@ST__CatBoost__D:7@\\
+Self-training(LR)-O & \textbf{@ST__LR__O:0@}\,\ensuremath{\pm}\,@ST__LR__O:1@ & @ST__LR__O:2@\,\ensuremath{\pm}\,@ST__LR__O:3@ & @ST__LR__O:4@\,\ensuremath{\pm}\,@ST__LR__O:5@ & @ST__LR__O:6@\,\ensuremath{\pm}\,@ST__LR__O:7@\\
+Self-training(LR)-D & @ST__LR__D:0@\,\ensuremath{\pm}\,@ST__LR__D:1@ & @ST__LR__D:2@\,\ensuremath{\pm}\,@ST__LR__D:3@ & @ST__LR__D:4@\,\ensuremath{\pm}\,@ST__LR__D:5@ & @ST__LR__D:6@\,\ensuremath{\pm}\,@ST__LR__D:7@\\\midrule
+\multicolumn{5}{l}{\textbf{Active Learning}}\\\midrule
+Active Learning(RF)-O & @AL__RF__O:0@\,\ensuremath{\pm}\,@AL__RF__O:1@ & @AL__RF__O:2@\,\ensuremath{\pm}\,@AL__RF__O:3@ & @AL__RF__O:4@\,\ensuremath{\pm}\,@AL__RF__O:5@ & @AL__RF__O:6@\,\ensuremath{\pm}\,@AL__RF__O:7@\\
+Active  Learning(RF)-D & @AL__RF__D:0@\,\ensuremath{\pm}\,@AL__RF__D:1@ & @AL__RF__D:2@\,\ensuremath{\pm}\,@AL__RF__D:3@ & @AL__RF__D:4@\,\ensuremath{\pm}\,@AL__RF__D:5@ & @AL__RF__D:6@\,\ensuremath{\pm}\,@AL__RF__D:7@\\
+Active Learning(CB)-O & @AL__CatBoost__O:0@\,\ensuremath{\pm}\,@AL__CatBoost__O:1@ & @AL__CatBoost__O:2@\,\ensuremath{\pm}\,@AL__CatBoost__O:3@ & @AL__CatBoost__O:4@\,\ensuremath{\pm}\,@AL__CatBoost__O:5@ & @AL__CatBoost__O:6@\,\ensuremath{\pm}\,@AL__CatBoost__O:7@\\
+Active Learning(CB)-D & @AL__CatBoost__D:0@\,\ensuremath{\pm}\,@AL__CatBoost__D:1@ & @AL__CatBoost__D:2@\,\ensuremath{\pm}\,@AL__CatBoost__D:3@ & @AL__CatBoost__D:4@\,\ensuremath{\pm}\,@AL__CatBoost__D:5@ & @AL__CatBoost__D:6@\,\ensuremath{\pm}\,@AL__CatBoost__D:7@\\
+Active Learning(LR)-O & @AL__LR__O:0@\,\ensuremath{\pm}\,@AL__LR__O:1@ & @AL__LR__O:2@\,\ensuremath{\pm}\,@AL__LR__O:3@ & @AL__LR__O:4@\,\ensuremath{\pm}\,@AL__LR__O:5@ & @AL__LR__O:6@\,\ensuremath{\pm}\,@AL__LR__O:7@\\
+Active Learning(LR)-D & @AL__LR__D:0@\,\ensuremath{\pm}\,@AL__LR__D:1@ & \textbf{@AL__LR__D:2@}\,\ensuremath{\pm}\,@AL__LR__D:3@ & @AL__LR__D:4@\,\ensuremath{\pm}\,@AL__LR__D:5@ & @AL__LR__D:6@\,\ensuremath{\pm}\,@AL__LR__D:7@\\\midrule
+\multicolumn{5}{l}{\textbf{ALST}}\\\midrule
+ALST(RF)-O & @AL-ST__RF__O:0@\,\ensuremath{\pm}\,@AL-ST__RF__O:1@ & @AL-ST__RF__O:2@\,\ensuremath{\pm}\,@AL-ST__RF__O:3@ & @AL-ST__RF__O:4@\,\ensuremath{\pm}\,@AL-ST__RF__O:5@ & @AL-ST__RF__O:6@\,\ensuremath{\pm}\,@AL-ST__RF__O:7@\\
+ALST(RF)-D & @AL-ST__RF__D:0@\,\ensuremath{\pm}\,@AL-ST__RF__D:1@ & @AL-ST__RF__D:2@\,\ensuremath{\pm}\,@AL-ST__RF__D:3@ & @AL-ST__RF__D:4@\,\ensuremath{\pm}\,@AL-ST__RF__D:5@ & @AL-ST__RF__D:6@\,\ensuremath{\pm}\,@AL-ST__RF__D:7@\\
+ALST(CB)-O & @AL-ST__CatBoost__O:0@\,\ensuremath{\pm}\,@AL-ST__CatBoost__O:1@ & @AL-ST__CatBoost__O:2@\,\ensuremath{\pm}\,@AL-ST__CatBoost__O:3@ & @AL-ST__CatBoost__O:4@\,\ensuremath{\pm}\,@AL-ST__CatBoost__O:5@ & @AL-ST__CatBoost__O:6@\,\ensuremath{\pm}\,@AL-ST__CatBoost__O:7@\\
+ALST(CB)-D & @AL-ST__CatBoost__D:0@\,\ensuremath{\pm}\,@AL-ST__CatBoost__D:1@ & @AL-ST__CatBoost__D:2@\,\ensuremath{\pm}\,@AL-ST__CatBoost__D:3@ & @AL-ST__CatBoost__D:4@\,\ensuremath{\pm}\,@AL-ST__CatBoost__D:5@ & @AL-ST__CatBoost__D:6@\,\ensuremath{\pm}\,@AL-ST__CatBoost__D:7@\\
+ALST(LR)-O & \textbf{@AL-ST__LR__O:0@}\,\ensuremath{\pm}\,@AL-ST__LR__O:1@ & @AL-ST__LR__O:2@\,\ensuremath{\pm}\,@AL-ST__LR__O:3@ & \textbf{@AL-ST__LR__O:4@}\,\ensuremath{\pm}\,@AL-ST__LR__O:5@ & \textbf{@AL-ST__LR__O:6@}\,\ensuremath{\pm}\,@AL-ST__LR__O:7@\\
+ALST(LR)-D & @AL-ST__LR__D:0@\,\ensuremath{\pm}\,@AL-ST__LR__D:1@ & @AL-ST__LR__D:2@\,\ensuremath{\pm}\,@AL-ST__LR__D:3@ & @AL-ST__LR__D:4@\,\ensuremath{\pm}\,@AL-ST__LR__D:5@ & @AL-ST__LR__D:6@\,\ensuremath{\pm}\,@AL-ST__LR__D:7@\\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\par\smallskip{\footnotesize At the first budget, ST and ALST use the same random labels and are identical by construction; AL is a supervised fit on those labels. Always predicting the positive class gives 56.27\% F1 (mean across held-out folds).}
+\end{table}

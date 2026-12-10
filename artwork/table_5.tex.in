@@ -1,0 +1,31 @@
+\begin{table}[H]
+\centering
+\caption{Mean ranks among the 18 configurations. Lower is better.}\label{rank}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.04}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{Strategy} & \textbf{Portugal} & \textbf{OULAD} & \textbf{XuetangX} & \textbf{Overall}\\
+\midrule
+ALST(CB)-D & @AL-ST__CatBoost__D:0@ & @AL-ST__CatBoost__D:1@ & \textbf{@AL-ST__CatBoost__D:2@} & \textbf{@AL-ST__CatBoost__D:3@}\\
+ALST(CB)-O & @AL-ST__CatBoost__O:0@ & @AL-ST__CatBoost__O:1@ & @AL-ST__CatBoost__O:2@ & @AL-ST__CatBoost__O:3@\\
+Active Learning(CB)-D & @AL__CatBoost__D:0@ & \textbf{@AL__CatBoost__D:1@} & @AL__CatBoost__D:2@ & @AL__CatBoost__D:3@\\
+Active Learning(CB)-O & @AL__CatBoost__O:0@ & \textbf{@AL__CatBoost__O:1@} & @AL__CatBoost__O:2@ & @AL__CatBoost__O:3@\\
+Active Learning(RF)-D & @AL__RF__D:0@ & @AL__RF__D:1@ & @AL__RF__D:2@ & @AL__RF__D:3@\\
+ALST(RF)-D & @AL-ST__RF__D:0@ & @AL-ST__RF__D:1@ & @AL-ST__RF__D:2@ & @AL-ST__RF__D:3@\\
+Active Learning(LR)-O & @AL__LR__O:0@ & @AL__LR__O:1@ & @AL__LR__O:2@ & @AL__LR__O:3@\\
+Self-Training(CB)-D & @ST__CatBoost__D:0@ & @ST__CatBoost__D:1@ & @ST__CatBoost__D:2@ & @ST__CatBoost__D:3@\\
+Active Learning(RF)-O & @AL__RF__O:0@ & @AL__RF__O:1@ & @AL__RF__O:2@ & @AL__RF__O:3@\\
+Self-Training(CB)-O & @ST__CatBoost__O:0@ & @ST__CatBoost__O:1@ & @ST__CatBoost__O:2@ & @ST__CatBoost__O:3@\\
+ALST(RF)-O & @AL-ST__RF__O:0@ & @AL-ST__RF__O:1@ & @AL-ST__RF__O:2@ & @AL-ST__RF__O:3@\\
+Active Learning(LR)-D & @AL__LR__D:0@ & @AL__LR__D:1@ & @AL__LR__D:2@ & @AL__LR__D:3@\\
+ALST(LR)-O & \textbf{@AL-ST__LR__O:0@} & @AL-ST__LR__O:1@ & @AL-ST__LR__O:2@ & @AL-ST__LR__O:3@\\
+Self-Training(LR)-O & @ST__LR__O:0@ & @ST__LR__O:1@ & @ST__LR__O:2@ & @ST__LR__O:3@\\
+Self-Training(LR)-D & @ST__LR__D:0@ & @ST__LR__D:1@ & @ST__LR__D:2@ & @ST__LR__D:3@\\
+Self-Training(RF)-D & @ST__RF__D:0@ & @ST__RF__D:1@ & @ST__RF__D:2@ & @ST__RF__D:3@\\
+Self-Training(RF)-O & @ST__RF__O:0@ & @ST__RF__O:1@ & @ST__RF__O:2@ & @ST__RF__O:3@\\
+ALST(LR)-D & @AL-ST__LR__D:0@ & @AL-ST__LR__D:1@ & @AL-ST__LR__D:2@ & @AL-ST__LR__D:3@\\
+\bottomrule
+\end{tabular*}
+\end{table}

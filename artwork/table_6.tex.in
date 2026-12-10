@@ -1,0 +1,9 @@
+\begin{table}[H]\centering\footnotesize\caption{Smallest evaluated label budget (\%) attaining 99\% of the matched full-supervision mean F1. Entries are ST / AL / ALST; -- means not reached.\label{nearfull}}\begin{tabular}{lrrr}\toprule
+Learner--input & Portugal & OULAD & XuetangX\\\midrule
+CB-D & @1@ & @2@ & @3@\\
+CB-O & @1@ & @2@ & @3@\\
+LR-D & @1@ & @2@ & @3@\\
+LR-O & @1@ & @2@ & @3@\\
+RF-D & @1@ & @2@ & @3@\\
+RF-O & @1@ & @2@ & @3@\\
+\bottomrule\end{tabular}\end{table}

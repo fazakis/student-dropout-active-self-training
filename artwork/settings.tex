@@ -1,0 +1,19 @@
+\begin{table}[H]
+\caption{Configuration Parameters.} \label{tab:1}
+\begin{adjustwidth}{-\extralength}{0cm}
+\footnotesize
+\begin{tabularx}{\fulllength}{l L L}
+\toprule
+\textbf{Method} & \textbf{Configuration Setting} \\ 
+\midrule
+Deep SVDD & 100 epochs; batch size 64; Adam learning rate 0.001 and epsilon 0.000001; hidden layers with 100 and 50 units; 128-dimensional output; ReLU; no bias terms; CPU. Fit once per outer fold using all training inputs and no labels.\\\midrule
+Logistic Regression (LR) & penalty=L2; C=100; solver=lbfgs; max\_iter=1000; tol=0.0001; fit\_intercept=True; class\_weight=None \\\midrule
+Random Forest (RF) & n\_estimators=100; min\_samples\_leaf=2; min\_samples\_split=2; criterion=gini; max\_depth=None; class\_weight=None; bootstrap=True; max\_features=sqrt \\\midrule
+CatBoost (CB) & iterations=300; depth=6; learning\_rate=0.05; l2\_leaf\_reg=3; boosting\_type=Plain; loss\_function=Logloss; no class weighting.\\\midrule
+Self-Training (ST) & threshold=0.90; criterion=threshold; max\_iter=10. \\\midrule
+Active Learning (AL) & Sampling Method: Pool-based sampling; Query Strategy: Entropy sampling; Query the highest-entropy unlabeled examples from U in one batch per budget step \\\midrule
+ALST & Use the same starting pool and entropy query rule. Query probabilities come from the previous final self-trained classifier. After obtaining true labels, fit a new self-training model. Pseudo-labelled rows remain eligible for a true-label query.\\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\end{table}
