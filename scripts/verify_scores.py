@@ -1,4 +1,5 @@
 """Recompute the reported mean and SD from the held-out confusion counts."""
+
 import csv
 from collections import defaultdict
 from math import isclose
@@ -33,8 +34,12 @@ def main():
         assert len(scores) == 3
         for field, value in (("mean", mean(scores)), ("std", stdev(scores))):
             if not isclose(value, float(row[field]), abs_tol=1e-10):
-                raise ValueError(f"{key} {field}: computed {value}, expected {row[field]}")
-    print(f"Verified mean and sample SD for {len(reference)} dataset–method–budget cells.")
+                raise ValueError(
+                    f"{key} {field}: computed {value}, expected {row[field]}"
+                )
+    print(
+        f"Verified mean and sample SD for {len(reference)} dataset–method–budget cells."
+    )
 
 
 if __name__ == "__main__":

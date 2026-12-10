@@ -1,4 +1,5 @@
 """Download the pinned public inputs; restrict extraction to files used by the feature builders."""
+
 import argparse
 import hashlib
 import shutil
@@ -39,22 +40,41 @@ def prepare(dataset):
     if not target.exists() or digest(target) != expected:
         with tempfile.TemporaryDirectory(dir=target.parent) as temp:
             path = Path(temp) / "download"
-            with urllib.request.urlopen(url, timeout=120) as response, path.open("wb") as stream:
+            with urllib.request.urlopen(url, timeout=120) as response, path.open(
+                "wb"
+            ) as stream:
                 shutil.copyfileobj(response, stream)
             if digest(path) != expected:
                 raise ValueError(f"{dataset}: archive checksum mismatch")
             path.replace(target)
     if dataset == "OULAD":
         import oulad
+
         with zipfile.ZipFile(target) as archive:
-            for name in ("assessments", "courses", "studentAssessment", "studentInfo", "studentRegistration", "studentVle"):
+            for name in (
+                "assessments",
+                "courses",
+                "studentAssessment",
+                "studentInfo",
+                "studentRegistration",
+                "studentVle",
+            ):
                 archive.extract(name + ".csv", target.parent)
         oulad.main()
     if dataset == "XuetangX":
         import py7zr
         import xuetangx
-        members = [f"KDDCUP2015data/{split}/{name}.csv" for split in ("train", "test")
-                   for name in ("date", "enrollment_" + split, "truth_" + split, "log_" + split)]
+
+        members = [
+            f"KDDCUP2015data/{split}/{name}.csv"
+            for split in ("train", "test")
+            for name in (
+                "date",
+                "enrollment_" + split,
+                "truth_" + split,
+                "log_" + split,
+            )
+        ]
         with py7zr.SevenZipFile(target) as archive:
             archive.extract(path=target.parent, targets=members)
         xuetangx.main()

@@ -1,3 +1,4 @@
+-c constraints-main.txt
 --extra-index-url https://download.pytorch.org/whl/cpu
 numpy==2.5.4
 scipy==1.18.1
